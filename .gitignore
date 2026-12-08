@@ -16,6 +16,8 @@ creatives/remotion-project/my-ads/public/*.mp3
 creatives/remotion-project/my-ads/public/*.jpg
 creatives/remotion-project/my-ads/public/*.png
 creatives/remotion-project/my-ads/public/*.mp4
+# Campaign-specific media in public/ subfolders (e.g. public/<campaign>/vo, bgm, sfx copies)
+creatives/remotion-project/my-ads/public/*/
 
 # Archive folder (past project outputs — not part of the clean template)
 _archive/
